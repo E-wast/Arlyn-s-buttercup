@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoCycle - SDG 12 Recycling</title>
+
+<style>
+/* ----- Color Palette (SDG 12) ----- */
+:root {
+    --sdg-yellow: #C6922A;
+    --sdg-dark: #4D3B1C;
+    --sdg-light: #F7E9C0;
+    --text-dark: #222;
+    --white: #fff;
+}
+
+
+/* ----- Reset ------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ----- Layout ----- */
+body {
+    background: var(--sdg-light);
+    color: var(--text-dark);
+    padding-bottom: 40px;
+}
+
+/* ----- Header ----- */
+header {
+    background: var(--sdg-yellow);
+    padding: 15px 25px;
+    color: var(--white);
+}
+header h1 {
+    margin-bottom: 8px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ----- Hero Section ----- */
+#hero {
+    padding: 60px 20px;
+    text-align: center;
+    background: var(--sdg-yellow);
+    color: var(--white);
+}
+#hero h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+#hero p {
+    opacity: 0.9;
+}
+
+/* ----- Buttons ----- */
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 12px 20px;
+    background: var(--sdg-dark);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+.btn:hover {
+    background: var(--sdg-yellow);
+    color: var(--white);
+}
+
+/* ----- Sections ----- */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+section h3 {
+    margin-bottom: 25px;
+    color: var(--sdg-dark);
+}
+
+/* ----- Footer ----- */
+footer {
+    background: var(--sdg-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Arlyn's Trash Map</h1>
+    <nav>
+        <ul>
+            <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About SDG 12</a></li>
+            <li><a href="howitworks.html">How It Works</a></li>
+            <li><a href="waste.html">Waste Items</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="hero">
+    <h2>Recycle Your Canteen Waste</h2>
+    <p>Helping students practice responsible consumption and proper waste disposal.</p>
+
+    <div class="button-group">
+        <a href="waste.html" class="btn">Select Waste Item</a>
+        <a href="scan.html" class="btn" >Can Product Barcode</a>
+        <a href="tips.html" class="btn">Learn Recycling Tips</a>
+        <a href="map.html" class="btn">Find Nearby Trash Can</a>
+    </div>
+</section>
+
+<section id="waste-options">
+    <h3>Common Canteen Waste Types</h3>
+
+    <div class="button-group">
+        <a href="waste-guide.html?item=plastic-bottle" class="btn">Plastic Bottles</a>
+        <a href="waste-guide.html?item=food-waste" class="btn">Food Waste</a>
+        <a href="waste-guide.html?item=plastic-wrapper" class="btn">Plastic Wrappers</a>
+        <a href="waste-guide.html?item=paper" class="btn">Paper/Carton</a>
+        <a href="waste-guide.html?item=cups" class="btn">Cups & Utensils</a>
+        <a href="waste-guide.html?item=others" class="btn">Others</a>
+    </div>
+</section>
+
+<section id="sdg12">
+    <h3>Why This Matters</h3>
+    <p>SDG 12 promotes responsible consumption and production. Recycling school waste reduces pollution and builds environmental awareness.</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2025 EcoCycle | SDG 12 Responsible Consumption & Production</p>
+</footer>
+
+</body>
+</html>
