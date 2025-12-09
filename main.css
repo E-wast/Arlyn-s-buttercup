@@ -1,11 +1,12 @@
 /* ----- Color Palette (SDG 12) ----- */
 :root {
-    --sdg-yellow: #C6922A;
+    --sdg-yellow: #8c6c2d;
     --sdg-dark: #4D3B1C;
     --sdg-light: #F7E9C0;
     --text-dark: #222;
     --white: #fff;
 }
+
 
 /* ----- Reset ------ */
 * {
