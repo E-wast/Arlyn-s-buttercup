@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How It Works - EcoCycle</title>
+
+<style>
+/* ----- SDG 12 Colors ----- */
+:root {
+    --sdg-yellow: #C6922A;
+    --sdg-dark: #4D3B1C;
+    --sdg-light: #F7E9C0;
+    --white: #fff;
+    --text-dark: #222;
+}
+
+/* ----- Reset ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--sdg-light);
+    color: var(--text-dark);
+    padding-bottom: 40px;
+}
+
+/* ----- Header ----- */
+header {
+    background: var(--sdg-yellow);
+    padding: 15px 25px;
+    color: var(--white);
+}
+header h1 {
+    margin-bottom: 8px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: bold;
+}
+
+/* ----- Sections ----- */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+section h2,
+section h3 {
+    color: var(--sdg-dark);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ----- Ordered Steps Box ----- */
+ol {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* ----- Flowchart ----- */
+pre {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ----- Footer ----- */
+footer {
+    background: var(--sdg-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>EcoCycle</h1>
+    <nav>
+        <ul>
+            <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About SDG 12</a></li>
+            <li><a href="howitworks.html">How It Works</a></li>
+            <li><a href="waste.html">Waste Items</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h2>How EcoCycle Works</h2>
+
+    <ol>
+        <li>Select your waste item.</li>
+        <li>Read proper disposal instructions.</li>
+        <li>Find your nearest bin using the map.</li>
+        <li>Dispose correctly and help reduce campus waste.</li>
+    </ol>
+</section>
+
+<section>
+    <h3>Simple Flowchart</h3>
+    <pre>
+[ Have Waste? ]
+        |
+        v
+[ Select Type ]
+        |
+        v
+[ Read Guide ]
+        |
+        v
+[ Go to Bin → (Map) ]
+        |
+        v
+[ Dispose Properly ]
+    </pre>
+</section>
+
+<footer>
+    <p>© 2025 EcoCycle</p>
+</footer>
+
+</body>
+
+</html>

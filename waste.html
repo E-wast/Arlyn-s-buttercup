@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Waste Item - EcoCycle</title>
+
+    <style>
+        :root {
+            --sdg-gold: #C69214;
+            --sdg-light: #F5E6C6;
+            --sdg-accent: #E8C078;
+            --sdg-dark: #6B4F1D;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--sdg-light);
+            margin: 0;
+            color: var(--sdg-dark);
+        }
+
+        header {
+            background: var(--sdg-gold);
+            padding: 15px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin: 0;
+            text-shadow: 1px 1px 2px #00000040;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.2s ease-in-out;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        section {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--sdg-dark);
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        button {
+            background: white;
+            border: 2px solid var(--sdg-gold);
+            padding: 14px 30px;
+            font-size: 1rem;
+            border-radius: 30px;
+            transition: 0.25s;
+            cursor: pointer;
+            font-weight: bold;
+            min-width: 160px;
+            box-shadow: 0 6px 16px #00000025;
+        }
+
+        button:hover {
+            background: var(--sdg-accent);
+            color: white;
+            transform: translateY(-4px);
+        }
+
+        footer {
+            text-align: center;
+            background: var(--sdg-gold);
+            padding: 15px;
+            color: white;
+            margin-top: 80px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>EcoCycle</h1>
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="about.html">About SDG 12</a></li>
+                <li><a href="howitworks.html">How It Works</a></li>
+                <li><a href="waste.html">Waste Items</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Select Your Waste Item</h2>
+
+        <div class="buttons">
+            <a href="waste-guide.html?item=plastic-bottle"><button>Plastic Bottle</button></a>
+            <a href="waste-guide.html?item=wrapper"><button>Plastic Wrapper</button></a>
+            <a href="waste-guide.html?item=cup"><button>Cup</button></a>
+            <a href="waste-guide.html?item=paper"><button>Paper</button></a>
+            <a href="waste-guide.html?item=food"><button>Food Waste</button></a>
+            <a href="waste-guide.html?item=others"><button>Others</button></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 EcoCycle</p>
+    </footer>
+
+</body>
+
+</html>

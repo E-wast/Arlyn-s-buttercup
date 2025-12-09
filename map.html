@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trash Map</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+
+<style>
+:root {
+    --sdg-main: #C69214;
+    --sdg-bg: #F5E6C6;
+    --sdg-accent: #E4BF6A;
+    --sdg-dark: #5D4616;
+}
+
+body{
+    margin:0;
+    background: var(--sdg-bg);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--sdg-dark);
+}
+
+/* Header */
+header{
+    background: var(--sdg-main);
+    padding: 15px 25px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color:white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+header h1{
+    margin:0;
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+header a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+header nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    padding:0;
+    margin:0;
+}
+header nav a:hover{
+    opacity: 0.8;
+}
+
+/* Title Section */
+.page-title{
+    text-align:center;
+    margin:40px 0 15px;
+    font-size:2rem;
+    color:var(--sdg-dark);
+    font-weight:700;
+}
+
+/* MAP container */
+#map { 
+    width:90%;
+    height: 500px; 
+    margin: 10px auto 40px;
+    border-radius:15px;
+    border:4px solid var(--sdg-main);
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Popup images */
+.popup-image{
+    max-width:200px;
+    border-radius:10px;
+    border:2px solid var(--sdg-main);
+    display:block;
+    margin-bottom:5px;
+}
+
+/* Footer */
+footer{
+    background:var(--sdg-main);
+    text-align:center;
+    padding:12px;
+    color:white;
+    margin-top:50px;
+}
+</style>
+    
+</head>
+<body>
+
+<header>
+    <h1>Arlyn's Trash Map</h1>
+    <nav>
+        <ul>
+            <li><a href="main.html">Home</a></li>
+            <li><a href="howitworks.html">How It Works</a></li>
+            <li><a href="waste.html">Waste Items</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h2 class="page-title">Find Nearby Recycling & Trash Locations</h2>
+
+<div id="map"></div>
+
+<footer>
+    © 2025 EcoCycle
+</footer>
+
+<script>
+function initMap(mapDataUrl){
+    const map = L.map('map').setView([8.3603,124.8684],17)
+
+    const openStreetMap = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+        maxZoom:19,
+        attribution:'&copy; OpenStreetMap contributors'
+    })
+
+    const satellite = L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        {attribution:'Tiles (c) Esri'}
+    );
+
+    openStreetMap.addTo(map);
+
+    const markerGroups = {};
+
+    fetch(mapDataUrl)
+        .then(response => response.json())
+        .then(data=>{
+            data.forEach(pin => {
+                const type = pin.locationType || "Other";
+
+                if(!markerGroups[type]){
+                    markerGroups[type] = L.layerGroup();
+                }
+
+                const marker = L.marker([pin.lat, pin.lng]).addTo(map);
+                const img = `<img src='${pin.img}' class="popup-image">`;
+                    marker.bindPopup(`
+                        ${img}
+                        <b>${pin.title}</b><br>
+                        ${pin.description}<br>
+                        <i>${pin.locationType}</i>
+                `);
+
+                markerGroups[type].addLayer(marker);
+            });
+
+            Object.values(markerGroups).forEach(group => group.addTo(map));
+
+            const baseMaps={
+                "OpenStreetMap":openStreetMap,
+                "Satellite":satellite
+            }
+
+            const overlayMaps={};
+
+            Object.keys(markerGroups).forEach(type=>{
+                overlayMaps[type] = markerGroups[type];
+            });
+
+            L.control.layers(baseMaps,overlayMaps,{collapsed:false}).addTo(map);
+        })
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+    initMap('map.json');
+});
+</script>
+</body>
+</html>

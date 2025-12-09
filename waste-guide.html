@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waste Guide - Arlyn's Can</title>
+
+<style>
+/* ----- SDG 12 Colors ----- */
+:root {
+    --sdg-yellow: #C6922A;
+    --sdg-dark: #4D3B1C;
+    --sdg-light: #F7E9C0;
+    --white: #fff;
+    --text-dark: #222;
+}
+
+/* ----- Reset ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--sdg-light);
+    color: var(--text-dark);
+}
+
+/* ----- Header ----- */
+header {
+    background: var(--sdg-yellow);
+    padding: 15px 25px;
+    color: var(--white);
+}
+header h1 {
+    margin-bottom: 8px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: bold;
+}
+
+/* ----- Sections ----- */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+section h2,
+section h3 {
+    color: var(--sdg-dark);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ----- Card Style for Guide ----- */
+ul {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    list-style: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    font-size: 1rem;
+}
+ul li {
+    margin-bottom: 10px;
+}
+
+/* ----- Button Link ----- */
+.btn {
+    display: inline-block;
+    background: var(--sdg-yellow);
+    padding: 12px 22px;
+    border-radius: 6px;
+    color: var(--white);
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ----- Footer ----- */
+footer {
+    background: var(--sdg-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Arlyn's Buttercup</h1>
+    <nav>
+        <ul>
+            <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About SDG 12</a></li>
+            <li><a href="howitworks.html">How It Works</a></li>
+            <li><a href="waste.html">Waste Items</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h2>Waste Disposal Guide</h2>
+    <p style="text-align:center;">This page will later show dynamic info based on the waste item selected.</p>
+
+    <h3>Example (Plastic Bottle)</h3>
+    <ul>
+        <li>Is it recyclable? <strong>Yes</strong></li>
+        <li>Where to dispose? <strong>Blue Bin</strong></li>
+        <li>Instructions: Rinse before recycling.</li>
+    </ul>
+
+    <div style="text-align:center;">
+        <a href="map.html" class="btn">Find Nearest Bin</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 EcoCycle</p>
+</footer>
+
+</body>
+
+</html>

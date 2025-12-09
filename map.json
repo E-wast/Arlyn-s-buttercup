@@ -1,0 +1,32 @@
+[
+    {
+        "name":"Trash Can",
+        "title":"Canteen Trash",
+        "description":"Trash that were bought from canteen",
+        "img":"https://i.pinimg.com/originals/69/f3/06/69f30621a0729b0d546a19532c09c72a.gif",
+        "lat":8.359356,
+        "lng":124.868779,
+        "locationType":"Canteen"
+    },
+    {
+        "name":"Comfort Room 1",
+        "title":"CR nga way yabi",
+        "description":"",
+        "img":"https://media1.tenor.com/m/fJK1WcHbXFAAAAAC/stuck-in-toilet-fell-into-toilet.gif",
+        "lat":8.359009695166359,
+        "lng":124.86911436078864,
+        "locationType":"Other"
+    },
+    {
+        "name":"Canteen Trash",
+        "title":"Trash Can",
+        "description":"Para sa mga ga dine-in pero naa ras gawas",
+        "img":"https://media1.tenor.com/m/fJK1WcHbXFAAAAAC/stuck-in-toilet-fell-into-toilet.gif",
+        "lat":8.35934278140041, 
+        "lng":124.86877664274927,
+        "locationType":"Other"
+    },
+    {
+
+    }
+]
